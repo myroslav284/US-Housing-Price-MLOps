@@ -82,8 +82,9 @@ def prepare_features_for_inference(
     # 7. Normalize spaces to underscores to match LightGBM's sanitized feature_name_
     df.columns = [str(c).replace(" ", "_") for c in df.columns]
 
-    # 8. Align columns strictly with what LightGBM expects (missing -> NaN)
-    df_aligned = df.reindex(columns=expected_features, fill_value=np.nan)
+    # 8. Align columns strictly with what LightGBM expects and ensure float64 dtypes (None -> NaN)
+    df_aligned = df.reindex(columns=expected_features, fill_value=np.nan).astype(float)
+    return df_aligned
     return df_aligned
 
 
