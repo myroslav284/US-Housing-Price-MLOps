@@ -8,6 +8,7 @@ plotly
 jupyter
 ipykernel
 scikit-learn
+streamlit 
 category-encoders
 joblib
 pytest
