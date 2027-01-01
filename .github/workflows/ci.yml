@@ -71,3 +71,22 @@ jobs:
           tags: |
             ${{ steps.prep.outputs.ui_image }}:${{ github.sha }}
             ${{ steps.prep.outputs.ui_image }}:latest
+
+      - name: Azure Login
+        uses: azure/login@v2
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+
+      - name: Deploy API and UI to Azure Container Apps
+        uses: azure/cli@v2
+        with:
+          inlineScript: |
+            az containerapp update \
+              --name housing-api \
+              --resource-group housing-mlops-rg \
+              --image ${{ steps.prep.outputs.api_image }}:${{ github.sha }}
+
+            az containerapp update \
+              --name housing-ui \
+              --resource-group housing-mlops-rg \
+              --image ${{ steps.prep.outputs.ui_image }}:${{ github.sha }}

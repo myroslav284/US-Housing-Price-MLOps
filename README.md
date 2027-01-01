@@ -2,6 +2,9 @@
 
 [![CI/CD Pipeline](https://github.com/myroslav284/US-Housing-Price-MLOps/actions/workflows/ci.yml/badge.svg)](https://github.com/myroslav284/US-Housing-Price-MLOps/actions/workflows/ci.yml)
 
+* **🌐 Live Interactive App (Streamlit):** https://housing-ui.purpledune-eb1c2648.italynorth.azurecontainerapps.io
+* **⚡ Live REST API (Swagger Docs):** https://housing-api.purpledune-eb1c2648.italynorth.azurecontainerapps.io/docs
+
 ## 📌 Project Overview
 An end-to-end production-grade Machine Learning and MLOps system for forecasting US housing prices (`2012–2023`, 884k+ records across 30 metropolitan areas). It combines strict temporal data splitting (zero future leakage), **MLflow** experiment tracking, **Optuna** hyperparameter optimization, local **SHAP** explainability, a **Groq LLM Real Estate Advisor**, and **Evidently AI** data drift monitoring.
 
