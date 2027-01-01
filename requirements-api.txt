@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+groq
+joblib
+numpy
+pandas
+pyarrow
+scikit-learn
+category-encoders
+lightgbm
+shap

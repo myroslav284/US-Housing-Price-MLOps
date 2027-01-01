@@ -14,6 +14,7 @@ venv/
 
 # Dataset files; keep documentation and placeholders
 data/raw/*
+!data/raw/uscities.csv
 !data/raw/README.md
 !data/raw/.gitkeep
 data/processed/*
@@ -23,10 +24,18 @@ data/processed/*
 # Experiment tracking and generated model artifacts
 mlruns/
 artifacts/
-models/
+models/*
+!models/champion_model.pkl
+!models/freq_encoder.pkl
+!models/target_encoder.pkl
 catboost_info/
 
 # Local databases and OS files
 *.db
 .DS_Store
 Thumbs.db
+
+# IDE, tests cache, and generated monitoring reports
+.vscode/
+.pytest_cache/
+monitoring/reports/

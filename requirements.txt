@@ -19,3 +19,10 @@ catboost
 optuna
 shap
 groq
+fastapi
+uvicorn
+pydantic
+python-dotenv
+requests
+httpx
+evidently

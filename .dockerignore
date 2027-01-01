@@ -1,0 +1,15 @@
+.venv/
+.git/
+.vscode/
+__pycache__/
+*.pyc
+.env
+notebooks/
+monitoring/
+tests/
+mlflow.db
+mlruns/
+catboost_info/
+data/processed/
+data/raw/*
+!data/raw/uscities.csv
